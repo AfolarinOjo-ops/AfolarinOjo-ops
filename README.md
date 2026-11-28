@@ -34,7 +34,7 @@ Computer Science graduate focused on bridging **applied machine learning**, **da
 
 ### 🚀 Featured Projects
 
-#### 1. [Brain Tumor Detection — Neuro-Oncology Intelligence Hub](https://github.com/YOUR-GITHUB-USERNAME/YOUR-BRAIN-TUMOR-REPO)
+#### 1. [Brain Tumor Detection — Neuro-Oncology Intelligence Hub](https://github.com/AfolarinOjo-ops/BRAIN-TUMOR-MRI-DETECTION)
 Multi-class brain MRI classification pipeline (`VGG-16`) paired with a multi-page **Streamlit** clinical portal featuring patient intake, Glasgow Coma Scale tracking, adjustable confidence thresholds, and structured diagnostic reporting.
 
 #### 2. [Smart Loan Evaluator](https://github.com/YOUR-GITHUB-USERNAME/YOUR-LOAN-REPO)
