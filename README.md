@@ -37,7 +37,7 @@ Computer Science graduate focused on bridging **applied machine learning**, **da
 #### 1. [Brain Tumor Detection — Neuro-Oncology Intelligence Hub](https://github.com/AfolarinOjo-ops/BRAIN-TUMOR-MRI-DETECTION)
 Multi-class brain MRI classification pipeline (`VGG-16`) paired with a multi-page **Streamlit** clinical portal featuring patient intake, Glasgow Coma Scale tracking, adjustable confidence thresholds, and structured diagnostic reporting.
 
-#### 2. [Smart Loan Evaluator](https://github.com/YOUR-GITHUB-USERNAME/YOUR-LOAN-REPO)
+#### 2. [Smart Loan Evaluator](https://github.com/AfolarinOjo-ops/SMART-LOAN-EVALUATOR)
 Interactive credit-risk and default prediction web application built with **Scikit-Learn**, **Pandas**, and **Streamlit** to score borrower profiles in real time.
 
 #### 3. [Smart Environmental Monitoring & IoT Controller](https://github.com/YOUR-GITHUB-USERNAME/YOUR-IOT-REPO)
