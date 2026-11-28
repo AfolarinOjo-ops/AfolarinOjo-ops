@@ -40,6 +40,6 @@ Multi-class brain MRI classification pipeline (`VGG-16`) paired with a multi-pag
 #### 2. [Smart Loan Evaluator](https://github.com/AfolarinOjo-ops/SMART-LOAN-EVALUATOR)
 Interactive credit-risk and default prediction web application built with **Scikit-Learn**, **Pandas**, and **Streamlit** to score borrower profiles in real time.
 
-#### 3. [Smart Environmental Monitoring & IoT Controller](https://github.com/YOUR-GITHUB-USERNAME/YOUR-IOT-REPO)
+#### 3. [Smart Environmental Monitoring & IoT Controller](https://github.com/AfolarinOjo-ops/BLUETOOTH-CONTROLLER)
 Zero-backend browser dashboard using the **Web Bluetooth API** to stream live sensor telemetry from an **Arduino Uno** with automated relay triggers and manual overrides.
 
