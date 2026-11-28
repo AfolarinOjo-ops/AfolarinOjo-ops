@@ -2,7 +2,7 @@
 
 # Ojo David Afolarin
 
-**Computer Science Graduate | Machine Learning, Python & Full-Stack IoT Developer**
+**Computer Science Graduate | Machine Learning and Python Developer | Creative Technologist**
 
 Building end-to-end AI systems, predictive analytics tools, and hardware-integrated web interfaces.
 
